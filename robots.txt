@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://stories.fnnfakenewsnetwork.com/sitemap.xml
+Sitemap: https://stories.fnnfakenewsnetwork.com/sitemap-news.xml

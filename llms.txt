@@ -1,0 +1,11 @@
+# FNN Fake News Network
+> First-principles reporting: what they said, when they said it, what happened, and the receipt.
+
+Published by Rich Diskin. Tips: wtf@fnnfakenewsnetwork.com
+How We Report: https://www.fnnfakenewsnetwork.com/standards
+
+## Sections
+- [Home](https://stories.fnnfakenewsnetwork.com/)
+- [Today's Paper](https://stories.fnnfakenewsnetwork.com/todays-paper/)
+- [Top Stories](https://stories.fnnfakenewsnetwork.com/top-stories/)
+- [RSS](https://stories.fnnfakenewsnetwork.com/feed.xml)
