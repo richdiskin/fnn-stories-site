@@ -130,7 +130,13 @@ nav.sections a.on,nav.sections a:hover{border-bottom-color:var(--accent);color:v
 .story.longread .scripture{margin:30px 0;padding:18px 20px;background:var(--well);border-left:4px solid var(--accent)}
 .story.longread .scripture p{font-family:var(--play);font-style:italic;font-size:20px;line-height:1.55;margin:0;color:var(--ink)}
 .story.longread .scripture cite{display:block;margin-top:10px;font-family:var(--cond);font-style:normal;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
-@media(max-width:480px){.story.longread .body p{font-size:18px;line-height:1.7}.story.longread .body>p:first-child{font-size:19px}.story.longread .pq{font-size:21px}.story.longread .scripture{padding:14px 16px}.story.longread .scripture p{font-size:18.5px}}
+.story.longread .body h2.sub{font-family:var(--cond);font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:2.1em 0 .7em;padding-top:12px;border-top:2px solid var(--ink);line-height:1.2}
+.story.longread .body .lr-list{margin:0 0 1.4em;padding:0;list-style:none}
+.story.longread .body .lr-list li{position:relative;font-family:var(--serif);font-size:19px;line-height:1.65;margin:0 0 .75em;padding-left:26px}
+.story.longread .body .lr-list li::before{content:"";position:absolute;left:4px;top:.62em;width:9px;height:9px;background:var(--accent)}
+.story.longread .body p.lr-tag{display:flex;flex-direction:column;gap:6px;font-family:var(--cond);font-size:16px;font-weight:700;letter-spacing:.04em;line-height:1.35;color:var(--muted);margin:0 0 1.6em;padding:10px 14px;background:var(--well);border-left:4px solid var(--accent)}
+.story.longread .body p.lr-tag span:first-child{color:var(--accent-strong);text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:480px){.story.longread .body p{font-size:18px;line-height:1.7}.story.longread .body>p:first-child{font-size:19px}.story.longread .pq{font-size:21px}.story.longread .scripture{padding:14px 16px}.story.longread .scripture p{font-size:18.5px}.story.longread .body .lr-list li{font-size:18px}.story.longread .body p.lr-tag{font-size:15px}}
 .verse{font-family:var(--play);font-style:italic;font-size:19px;color:var(--accent);margin:0 0 14px}
 .verse cite{font-style:normal;font-size:15px}
 .pray{margin:24px 0;padding:16px 18px;border-left:3px solid var(--fff-gold);background:#f7f3ea}
