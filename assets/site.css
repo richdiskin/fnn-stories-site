@@ -122,6 +122,15 @@ nav.sections a.on,nav.sections a:hover{border-bottom-color:var(--accent);color:v
 .rc-c .big{font-family:var(--disp);font-size:40px;line-height:1;color:var(--accent-on-ink);margin:8px 0}
 .rc-c .who{font-family:var(--cond);font-weight:600;font-size:15px;color:var(--muted-on-ink);margin:0}
 .rc-c a{color:var(--accent-on-ink)}
+.story.longread .body{max-width:640px;margin:22px auto 0}
+.story.longread .body p{font-family:var(--serif);font-size:19px;line-height:1.75;margin:0 0 1.25em}
+.story.longread .body>p:first-child{font-size:21px;line-height:1.65}
+.story.longread .body>p:first-child::first-letter{float:left;font-family:var(--play);font-weight:700;font-size:3.4em;line-height:.85;margin:.06em .1em 0 0;color:var(--accent)}
+.story.longread .pq{margin:32px 0;padding:6px 0 6px 18px;font-size:24px;line-height:1.35}
+.story.longread .scripture{margin:30px 0;padding:18px 20px;background:var(--well);border-left:4px solid var(--accent)}
+.story.longread .scripture p{font-family:var(--play);font-style:italic;font-size:20px;line-height:1.55;margin:0;color:var(--ink)}
+.story.longread .scripture cite{display:block;margin-top:10px;font-family:var(--cond);font-style:normal;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+@media(max-width:480px){.story.longread .body p{font-size:18px;line-height:1.7}.story.longread .body>p:first-child{font-size:19px}.story.longread .pq{font-size:21px}.story.longread .scripture{padding:14px 16px}.story.longread .scripture p{font-size:18.5px}}
 .verse{font-family:var(--play);font-style:italic;font-size:19px;color:var(--accent);margin:0 0 14px}
 .verse cite{font-style:normal;font-size:15px}
 .pray{margin:24px 0;padding:16px 18px;border-left:3px solid var(--fff-gold);background:#f7f3ea}
